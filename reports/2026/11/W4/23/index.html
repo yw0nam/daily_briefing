@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="One day of the briefing, with the state of every source.">
+<!-- slot: title -->
+<title>Briefing · 2026-11-23</title>
+<!-- /slot -->
+<style id="lang-rule">body [lang]:not([lang="en"]) { display: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+KR:wght@500;600&family=Noto+Serif+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../../../../src/style.css">
+<script src="../../../../../src/lang.js"></script>
+</head>
+<body>
+<header class="runner container">
+  <a class="wordmark" href="../../../../../"><span lang="en">Daily briefing</span><span lang="ko">오늘의 브리핑</span></a>
+  <label class="lang-switch">
+    <select id="lang-select" aria-label="Language">
+      <!-- slot: languages -->
+<option value="en">EN</option>
+<option value="ko">KO</option>
+<!-- /slot -->
+    </select>
+  </label>
+</header>
+
+<div class="page container">
+
+  <header class="front">
+    <div>
+      <div class="masthead">
+        <!-- slot: date lang=en -->
+<div lang="en">
+<h1>Monday, November 23</h1>
+<p class="dateline"><time datetime="2026-11-23T08:15:00+09:00"><span>2026-11-23</span> <span>prepared at 08:15</span></time></p>
+</div>
+<!-- /slot -->
+<!-- slot: date lang=ko -->
+<div lang="ko">
+<h1>11월 23일 월요일</h1>
+<p class="dateline"><time datetime="2026-11-23T08:15:00+09:00"><span>2026-11-23</span> <span>08:15 작성</span></time></p>
+</div>
+<!-- /slot -->
+      </div>
+
+      <section class="lead" aria-label="Summary">
+        <!-- slot: summary lang=en -->
+<div lang="en">
+<p>Only the weekly digest arrived today: issue 420 of Ruan Yifeng's Weekly, themed on how parallel AI-assisted work erodes focus, with ten items covering multi-agent design patterns, closed-model pricing, individual chip fabrication and browser internals.</p>
+<p>No daily news, trending or papers reports reached the spool this morning, and the project report is absent as well. Nothing awaits a decision; the missing daily sources need a look.</p>
+</div>
+<!-- /slot -->
+<!-- slot: summary lang=ko -->
+<div lang="ko">
+<p>오늘은 주간 다이제스트만 도착했습니다. 루안이펑 주간 420호로, AI를 활용한 병렬 작업이 집중력을 떨어뜨린다는 주제 아래 멀티 에이전트 설계 패턴, 폐쇄형 모델 가격, 개인 칩 제작, 브라우저 내부 구조 등 열 건을 다룹니다.</p>
+<p>일간 뉴스, 트렌딩, 논문 보고서는 오늘 아침 보관 폴더에 도착하지 않았고 프로젝트 보고서도 없습니다. 결정을 기다리는 항목은 없으며, 누락된 일간 소스의 확인이 필요합니다.</p>
+</div>
+<!-- /slot -->
+      </section>
+    </div>
+
+    <aside class="ledger">
+      <nav class="contents" aria-label="Contents">
+        <!-- slot: contents -->
+<ol>
+<li><a href="#ruanyf-weekly"><span class="toc-name">ruanyf-weekly</span><span class="toc-count">10</span></a></li>
+</ol>
+<p class="toc-zone"><span lang="en">Projects</span><span lang="ko">프로젝트</span></p>
+<ol>
+<li><a href="#yui-repo"><span class="toc-name">yui-repo</span><span class="toc-count">0</span></a></li>
+</ol>
+<!-- /slot -->
+      </nav>
+
+      <section class="health" aria-labelledby="attention">
+        <h2 id="attention"><span lang="en">Needs attention</span><span lang="ko">확인이 필요한 소스</span></h2>
+        <div class="notices">
+          <!-- slot: notices -->
+
+<!-- /slot -->
+        </div>
+      </section>
+    </aside>
+  </header>
+
+  <main>
+    <div class="zone">
+      <!-- slot: producers -->
+<section class="producer" aria-labelledby="ruanyf-weekly">
+<div class="producer-lede">
+<div class="producer-top"><h2 class="producer-head" id="ruanyf-weekly">ruanyf-weekly</h2><span class="count">10</span></div>
+<p class="producer-summary">Ruan Yifeng&#x27;s Weekly issue 420 has the theme &quot;The Most Distracted Year&quot;, on how AI-enabled parallel work erodes focus.</p>
+<!-- slot: intro:ruanyf-weekly lang=en -->
+<p class="intro" lang="en">The issue's theme piece, <a href="#ruanyf-weekly-1">The Most Distracted Year</a>, argues that parallel AI-assisted work erodes focus. <a href="#ruanyf-weekly-3">Three Patterns for Multi-Agent Systems</a> and <a href="#ruanyf-weekly-4">the price-performance analysis of closed models</a> bear on agent design and on the cost case for open-weight models.</p>
+<!-- /slot -->
+<!-- slot: intro:ruanyf-weekly lang=ko -->
+<p class="intro" lang="ko">이번 호의 주제 글인 <a href="#ruanyf-weekly-1">The Most Distracted Year</a>는 AI를 활용한 병렬 작업이 집중력을 떨어뜨린다고 주장합니다. <a href="#ruanyf-weekly-3">멀티 에이전트 시스템의 세 가지 패턴</a>과 <a href="#ruanyf-weekly-4">폐쇄형 모델의 가격 대비 성능 분석</a>은 에이전트 설계와 오픈 웨이트 모델의 비용 타당성에 관련됩니다.</p>
+<!-- /slot -->
+</div>
+<ol class="items">
+<li class="item item-lead" id="ruanyf-weekly-1">
+<div class="lead-text">
+<a class="item-title" href="https://alejandro-ao.com/blog/one-year-at-hugging-face/">The Most Distracted Year</a>
+<p class="item-excerpt">A Hugging Face evangelist reflects that running many AI agents across several projects leaves each one shallow. The lesson is that AI makes work easier but does not add hours, so priorities must be kept narrow.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">alejandro-ao.com</span><time datetime="2026-11-20">11-20</time></p>
+</div>
+</li>
+<li class="item" id="ruanyf-weekly-2">
+<a class="item-title" href="https://www.bloomberg.com/news/features/2026-11-18/gta-6-review-rockstar-games-latest-is-a-masterpiece">The Realism of GTA 6</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">The newly released sequel to the best-selling GTA 5 is praised for its lifelike depiction of a crime-ridden Miami, including emergent storylines that closely resemble reality.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">www.bloomberg.com</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-3">
+<a class="item-title" href="https://kadhar.dev/blog/multi-agent-systems-from-scratch">Three Patterns for Multi-Agent Systems</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">The article describes three ways to coordinate several AI agents: pipeline, orchestrator and shared whiteboard. It offers a practical vocabulary for designing agent workflows.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">kadhar.dev</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-4">
+<a class="item-title" href="https://village.dev/blog/closed-ai-models-now-dominate-the-price-performance-frontier/">Closed Models Now Dominate the Price-Performance Frontier</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">After US model vendors cut prices on low-end models, closed models offer better performance at almost every price point. This shifts the cost case for open-weight alternatives.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">village.dev</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-5">
+<a class="item-title" href="https://essenceia.github.io/projects/expresso/">How Individuals Can Order Custom Chips</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">The article covers wafer.space, a service that accepts individual chip orders for fabrication, with a minimum of 1,000 units at about 2 US dollars each. It lowers the barrier to custom silicon.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">essenceia.github.io</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-6">
+<a class="item-title" href="https://spectrum.ieee.org/find-my-ai-chip">Location Verification for AI Chips</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">US lawmakers plan to require chipmakers to build in location tracking to limit advanced chip access by China. The feature would depend on operating-system cooperation.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">spectrum.ieee.org</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+</ol>
+<details class="more">
+<summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+<ol class="items" style="--start: 6">
+<li class="item" id="ruanyf-weekly-7">
+<a class="item-title" href="https://browser.engineering/">Web Browser Engineering</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">A free English-language book explaining how web browsers work by building a simple browser in a few thousand lines of Python. It is a hands-on resource for learning browser internals.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">browser.engineering</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-8">
+<a class="item-title" href="https://github.com/cai114514114514/tinybrain">tinybrain</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">A from-scratch project for building a small Chinese-focused language model in PyTorch, covering data cleaning, tokenizer, pre-training, SFT, distillation and reinforcement learning.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">github.com</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-9">
+<a class="item-title" href="https://github.com/netdata/netdata">Netdata</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">An open-source dashboard that shows the status of all servers and services in one place. It is useful for unified infrastructure monitoring.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">github.com</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+<li class="item" id="ruanyf-weekly-10">
+<a class="item-title" href="https://worksinprogress.co/issue/the-future-of-war/">The Future of War</a>
+<p class="item-figure"><span class="figure-value"><time datetime="2026-11-20">11-20</time></span></p>
+<details class="item-detail">
+<summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+<p class="item-excerpt">A summary of a book arguing that sensor coverage, weapon range and munition precision make surprise attacks nearly impossible. Future wars are expected to be attritional and costly even for the winner.</p>
+<p class="item-meta"><span class="item-kind">weekly_digest</span><span class="item-host">worksinprogress.co</span><time datetime="2026-11-20">11-20</time></p>
+</details>
+</li>
+</ol>
+</details>
+</section>
+<!-- /slot -->
+    </div>
+
+    <div class="zone zone-projects">
+      <h2 class="zone-title"><span lang="en">Projects</span><span lang="ko">프로젝트</span></h2>
+      <!-- slot: personal -->
+<section class="producer" aria-labelledby="yui-repo">
+<div class="producer-lede">
+<div class="producer-top"><h3 class="producer-head" id="yui-repo">yui-repo</h3><span class="count">0</span></div>
+<p class="producer-summary">No report for this day</p>
+<!-- slot: intro:yui-repo lang=en -->
+<p class="intro" lang="en">No report from this source reached the spool for this day, so the section holds no items.</p>
+<!-- /slot -->
+<!-- slot: intro:yui-repo lang=ko -->
+<p class="intro" lang="ko">이 소스의 보고서가 이날 보관 폴더에 도착하지 않아 이 섹션에는 항목이 없습니다.</p>
+<!-- /slot -->
+</div>
+<p class="empty"><span lang="en">No items this run.</span><span lang="ko">이번 실행에는 항목이 없습니다.</span></p>
+</section>
+<!-- /slot -->
+    </div>
+  </main>
+
+  <nav class="days" aria-label="Other days">
+    <!-- slot: days -->
+<a class="prev" href="../../../../../reports/2026/11/W4/22/"><span class="day-label"><span lang="en">Previous day</span><span lang="ko">이전 날</span></span><span class="day-date">2026-11-22</span></a>
+<!-- /slot -->
+    <a class="all" href="../../../../../"><span class="day-date"><span lang="en">All days</span><span lang="ko">모든 날</span></span></a>
+    <a class="next" href="#" hidden><span class="day-label"><span lang="en">Next day</span><span lang="ko">다음 날</span></span><span class="day-date"></span></a>
+    <p class="next-none" hidden><span lang="en">No next day yet</span><span lang="ko">아직 다음 날이 없습니다</span></p>
+  </nav>
+
+</div>
+<script>
+  // The earliest of the next seven days that has a page; producers can skip days.
+  (function () {
+    var stamp = document.querySelector(".masthead time[datetime]");
+    var next = document.querySelector(".days .next");
+    var none = document.querySelector(".days .next-none");
+    if (!stamp || !next || !none) return;
+    var start = Date.parse(stamp.getAttribute("datetime").slice(0, 10) + "T00:00:00Z");
+    function folder(day) {
+      var week = Math.floor((Number(day.slice(8, 10)) - 1) / 7) + 1;
+      return "../../../../../reports/" + day.slice(0, 4) + "/" + day.slice(5, 7) + "/W" + week + "/" + day.slice(8, 10) + "/";
+    }
+    var days = [1, 2, 3, 4, 5, 6, 7].map(function (n) { return new Date(start + n * 864e5).toISOString().slice(0, 10); });
+    Promise.all(days.map(function (day) {
+      return fetch(folder(day), { method: "HEAD" }).then(function (r) { return r.ok ? day : null; }, function () { return null; });
+    })).then(function (found) {
+      var day = found.filter(Boolean)[0];
+      if (!day) { none.hidden = false; return; }
+      next.href = folder(day);
+      next.querySelector(".day-date").textContent = day;
+      next.hidden = false;
+    });
+  })();
+</script>
+</body>
+</html>
