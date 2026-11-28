@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="One day of the briefing, with the state of every source.">
+<!-- slot: title -->
+<title>Briefing · 2026-11-29</title>
+<!-- /slot -->
+<style id="lang-rule">body [lang]:not([lang="en"]) { display: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+KR:wght@500;600&family=Noto+Serif+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../../../../src/style.css">
+<script src="../../../../../src/lang.js"></script>
+</head>
+<body>
+<header class="runner container">
+  <a class="wordmark" href="../../../../../"><span lang="en">Daily briefing</span><span lang="ko">오늘의 브리핑</span></a>
+  <label class="lang-switch">
+    <select id="lang-select" aria-label="Language">
+      <!-- slot: languages -->
+<option value="en">EN</option>
+<option value="ko">KO</option>
+<!-- /slot -->
+    </select>
+  </label>
+</header>
+
+<div class="page container">
+
+  <header class="front">
+    <div>
+      <div class="masthead">
+        <!-- slot: date lang=en -->
+<div lang="en"><h1>Sunday, November 29</h1><p class="dateline"><time datetime="2026-11-29T08:15:00+09:00"><span>2026-11-29</span> <span>prepared at 08:15</span></time></p></div>
+<!-- /slot -->
+<!-- slot: date lang=ko -->
+<div lang="ko"><h1>11월 29일 일요일</h1><p class="dateline"><time datetime="2026-11-29T08:15:00+09:00"><span>2026-11-29</span> <span>08:15 작성</span></time></p></div>
+<!-- /slot -->
+      </div>
+
+      <section class="lead" aria-label="Summary">
+        <!-- slot: summary lang=en -->
+<div lang="en"><p>Agent tooling and agent evaluation run through the day: the trending repositories are led by security and skills frameworks, and the leading papers cover recurrent-state stability and benchmarks for computer-using and research agents. The news is led by a report on a hidden stake in Tether, the ICC&#x27;s Duterte trial and air strikes in Myanmar.</p><p>One item awaits the maintainer: a feature issue on showing which trigger made the assistant speak. One source needs a look: the cnn-topstories feed is stale and has no success on record, so world news may be incomplete.</p></div>
+<!-- /slot -->
+<!-- slot: summary lang=ko -->
+<div lang="ko"><p>하루 전반에 에이전트 도구와 에이전트 평가가 두드러집니다. 인기 저장소는 보안 및 스킬 프레임워크가 이끌고, 주요 논문은 순환 상태 안정성과 컴퓨터 사용·리서치 에이전트 벤치마크를 다룹니다. 뉴스는 테더의 비공개 지분 보도, ICC의 두테르테 재판, 미얀마 공습이 중심입니다.</p><p>관리자의 판단을 기다리는 항목은 비서가 말을 시작한 계기를 표시하자는 기능 이슈 한 건입니다. 확인이 필요한 소스는 한 곳으로, cnn-topstories 피드가 지연 상태이며 성공 기록이 없어 세계 뉴스에 누락이 있을 수 있습니다.</p></div>
+<!-- /slot -->
+      </section>
+    </div>
+
+    <aside class="ledger">
+      <nav class="contents" aria-label="Contents">
+        <!-- slot: contents -->
+<ol>
+<li><a href="#world-news"><span class="toc-name">world-news</span><span class="status status-stale"><span lang="en">stale</span><span lang="ko">지연</span></span><span class="toc-count">10</span></a></li>
+<li><a href="#github-trending-daily"><span class="toc-name">github-trending-daily</span><span class="toc-count">10</span></a></li>
+<li><a href="#huggingface-papers-daily"><span class="toc-name">huggingface-papers-daily</span><span class="toc-count">10</span></a></li>
+</ol>
+<p class="toc-zone"><span lang="en">Projects</span><span lang="ko">프로젝트</span></p>
+<ol>
+<li><a href="#yui-repo"><span class="toc-name">yui-repo</span><span class="toc-count">1</span></a></li>
+</ol>
+<!-- /slot -->
+      </nav>
+
+      <section class="health" aria-labelledby="attention">
+        <h2 id="attention"><span lang="en">Needs attention</span><span lang="ko">확인이 필요한 소스</span></h2>
+        <div class="notices">
+          <!-- slot: notices -->
+<div class="notice"><p class="notice-head"><span class="status status-stale"><span lang="en">Stale</span><span lang="ko">지연</span></span><span class="source-name"><span class="source-producer">world-news</span> cnn-topstories</span></p><p class="notice-detail"><span lang="en">No success on record</span><span lang="ko">성공 기록 없음</span></p></div>
+
+<!-- /slot -->
+        </div>
+      </section>
+    </aside>
+  </header>
+
+  <main>
+    <div class="zone">
+      <!-- slot: producers -->
+<section class="producer" aria-labelledby="world-news"><div class="producer-lede"><div class="producer-top"><h2 class="producer-head" id="world-news">world-news</h2><span class="count">10</span></div><p class="producer-summary">World news roundup: 10 items from 3 live feed(s)</p>
+<!-- slot: intro:world-news lang=en -->
+<p class="intro" lang="en">The <a href="#world-news-1">report on a secret stake in Tether</a> and <a href="#world-news-2">the piece on AI agents entering big business</a> lead the day. Courts and conflict follow, with <a href="#world-news-3">the pressure on the ICC during the Duterte trial</a> and <a href="#world-news-6">air strikes in Myanmar</a>. One feed, cnn-topstories, is stale, so coverage may be incomplete.</p>
+<!-- /slot -->
+<!-- slot: intro:world-news lang=ko -->
+<p class="intro" lang="ko"><a href="#world-news-1">테더의 비공개 지분에 관한 보도</a>와 <a href="#world-news-2">AI 에이전트가 대기업 시장에 진입한다는 기사</a>가 오늘의 중심입니다. 이어 <a href="#world-news-3">두테르테 재판을 둘러싼 ICC의 부담</a>과 <a href="#world-news-6">미얀마 공습</a> 소식이 있습니다. cnn-topstories 피드 한 곳이 지연 상태여서 일부 기사가 빠졌을 수 있습니다.</p>
+<!-- /slot -->
+</div>
+<ol class="items">
+<li class="item item-lead" id="world-news-1"><div class="lead-text"><a class="item-title" href="https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1">The Russian billionaire with a secret stake in Tether</a><p class="item-excerpt">Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-11-28T17:00:05Z">02:00</time></p></div></li>
+<li class="item" id="world-news-2"><a class="item-title" href="https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1">AI agents are coming for big business</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T05:00:14Z">11-28 14:00</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">The technology could unleash much greater competition. But users are wary of giving away too much</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-11-28T05:00:14Z">11-28 14:00</time></p></details></li>
+<li class="item" id="world-news-3"><a class="item-title" href="https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe">The little court that’s never been busier. Or under more pressure</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T05:00:25Z">11-28 14:00</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-11-28T05:00:25Z">11-28 14:00</time></p></details></li>
+<li class="item" id="world-news-4"><a class="item-title" href="https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1">‘Only in America’ and other good lies</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T05:00:32Z">11-28 14:00</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Diverse societies need noble myths to keep them whole</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-11-28T05:00:32Z">11-28 14:00</time></p></details></li>
+<li class="item" id="world-news-5"><a class="item-title" href="https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss">Argentina&#x27;s bid to stop Falklands oil drilling rejected</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T18:01:05Z">03:01</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-28T18:01:05Z">03:01</time></p></details></li>
+<li class="item" id="world-news-6"><a class="item-title" href="https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&amp;at_campaign=rss">Dozens killed in Myanmar military strikes on wedding venue and school</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T16:53:20Z">01:53</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Air strikes by Myanmar&#x27;s military government have killed dozens of civilians across the South East Asian nation in recent days.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-28T16:53:20Z">01:53</time></p></details></li>
+</ol>
+<details class="more"><summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary><ol class="items" style="--start: 6">
+<li class="item" id="world-news-7"><a class="item-title" href="https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&amp;at_campaign=rss">Two staff killed in Israeli strike on Gaza medical clinic, MSF says</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T10:34:58Z">11-28 19:34</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">The Israeli military says it targeted &quot;Hamas terrorists&quot; in the strike which has been condemned by the World Health Organization.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-28T10:34:58Z">11-28 19:34</time></p></details></li>
+<li class="item" id="world-news-8"><a class="item-title" href="https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&amp;at_campaign=rss">OpenAI counter-sues Apple over alleged theft of trade secrets</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-28T11:35:34Z">11-28 20:35</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-28T11:35:34Z">11-28 20:35</time></p></details></li>
+<li class="item" id="world-news-9"><a class="item-title" href="https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&amp;at_campaign=rss">Faisal Islam: Why Trump&#x27;s new tariffs are less of a threat</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-26T19:55:58Z">11-27 04:55</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump&#x27;s tenure.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-26T19:55:58Z">11-27 04:55</time></p></details></li>
+<li class="item" id="world-news-10"><a class="item-title" href="https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&amp;at_campaign=rss">From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale</a><p class="item-figure"><span class="figure-value"><time datetime="2026-11-27T00:58:49Z">11-27 09:58</time></span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.</p><p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-11-27T00:58:49Z">11-27 09:58</time></p></details></li>
+</ol></details>
+</section>
+
+<section class="producer" aria-labelledby="github-trending-daily"><div class="producer-lede"><div class="producer-top"><h2 class="producer-head" id="github-trending-daily">github-trending-daily</h2><span class="count">10</span></div><p class="producer-summary">GitHub trending (daily): top 10 repos by stars</p>
+<!-- slot: intro:github-trending-daily lang=en -->
+<p class="intro" lang="en">Agent tooling dominates: <a href="#github-trending-daily-1">Claude-BugHunter</a> gained the most stars today, and <a href="#github-trending-daily-2">superpowers</a> and <a href="#github-trending-daily-6">firecrawl</a> follow among the established projects. <a href="#github-trending-daily-4">minimind</a> is the notable training-from-scratch entry.</p>
+<!-- /slot -->
+<!-- slot: intro:github-trending-daily lang=ko -->
+<p class="intro" lang="ko">에이전트 도구가 강세입니다. <a href="#github-trending-daily-1">Claude-BugHunter</a>가 오늘 가장 많은 별을 받았고, 기존 프로젝트 중에서는 <a href="#github-trending-daily-2">superpowers</a>와 <a href="#github-trending-daily-6">firecrawl</a>이 뒤를 잇습니다. <a href="#github-trending-daily-4">minimind</a>는 처음부터 모델을 학습시키는 주목할 만한 항목입니다.</p>
+<!-- /slot -->
+</div>
+<ol class="items">
+<li class="item item-lead" id="github-trending-daily-1"><div class="lead-text"><a class="item-title" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a><p class="item-figure"><span class="figure-value">1,372</span><span class="figure-label">stars today</span></p><p class="item-excerpt">A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. 27,265 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></div></li>
+<li class="item" id="github-trending-daily-2"><a class="item-title" href="https://github.com/obra/superpowers">obra/superpowers</a><p class="item-figure"><span class="figure-value">809</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">An agentic skills framework &amp; software development methodology that works. 329,083 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-3"><a class="item-title" href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a><p class="item-figure"><span class="figure-value">561</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/. 67,505 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-4"><a class="item-title" href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a><p class="item-figure"><span class="figure-value">391</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. 72,556 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-5"><a class="item-title" href="https://github.com/cursor/plugins">cursor/plugins</a><p class="item-figure"><span class="figure-value">214</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Cursor plugin specification and official plugins. 20,173 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-6"><a class="item-title" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a><p class="item-figure"><span class="figure-value">717</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. 212,267 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+</ol>
+<details class="more"><summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary><ol class="items" style="--start: 6">
+<li class="item" id="github-trending-daily-7"><a class="item-title" href="https://github.com/nginx/nginx">nginx/nginx</a><p class="item-figure"><span class="figure-value">131</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">The official NGINX Open Source repository. 33,753 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-8"><a class="item-title" href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a><p class="item-figure"><span class="figure-value">111</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. 13,031 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-9"><a class="item-title" href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a><p class="item-figure"><span class="figure-value">499</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. 74,910 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+<li class="item" id="github-trending-daily-10"><a class="item-title" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a><p class="item-figure"><span class="figure-value">519</span><span class="figure-label">stars today</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary. 76,827 stars in all.</p><p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-11-28T23:00:03Z">08:00</time></p></details></li>
+</ol></details>
+</section>
+
+<section class="producer" aria-labelledby="huggingface-papers-daily"><div class="producer-lede"><div class="producer-top"><h2 class="producer-head" id="huggingface-papers-daily">huggingface-papers-daily</h2><span class="count">10</span></div><p class="producer-summary">HuggingFace daily papers: top 10 of 50 today</p>
+<!-- slot: intro:huggingface-papers-daily lang=en -->
+<p class="intro" lang="en">The most upvoted paper, <a href="#huggingface-papers-daily-1">Stable Gated DeltaNet-2</a>, addresses recurrent state instability in linear attention. Agent evaluation is a second theme, with <a href="#huggingface-papers-daily-2">OS-Omni</a> on long-horizon computer use and <a href="#huggingface-papers-daily-9">DRBench Pro</a> on deep research agents.</p>
+<!-- /slot -->
+<!-- slot: intro:huggingface-papers-daily lang=ko -->
+<p class="intro" lang="ko">추천 수가 가장 많은 논문 <a href="#huggingface-papers-daily-1">Stable Gated DeltaNet-2</a>는 선형 어텐션의 순환 상태 불안정을 다룹니다. 에이전트 평가가 또 하나의 주제로, <a href="#huggingface-papers-daily-2">OS-Omni</a>는 장기 컴퓨터 사용 작업을, <a href="#huggingface-papers-daily-9">DRBench Pro</a>는 심층 리서치 에이전트를 다룹니다.</p>
+<!-- /slot -->
+</div>
+<ol class="items">
+<li class="item item-lead" id="huggingface-papers-daily-1"><figure class="item-image"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34051.png" alt=""></figure><div class="lead-text"><a class="item-title" href="https://huggingface.co/papers/2611.34051">Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability</a><p class="item-figure"><span class="figure-value">135</span><span class="figure-label">upvotes</span></p><p class="item-excerpt">Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context ret…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></div></li>
+<li class="item" id="huggingface-papers-daily-2"><a class="item-title" href="https://huggingface.co/papers/2611.34232">OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms</a><p class="item-figure"><span class="figure-value">114</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon w…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-3"><a class="item-title" href="https://huggingface.co/papers/2611.34813">Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models</a><p class="item-figure"><span class="figure-value">63</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the v…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-4"><a class="item-title" href="https://huggingface.co/papers/2611.31619">What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models</a><p class="item-figure"><span class="figure-value">59</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small …</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-22T19:00:00Z">11-23 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-5"><a class="item-title" href="https://huggingface.co/papers/2611.34457">ProxyGenBench: Benchmarking Proxy-Guided Video Generation</a><p class="item-figure"><span class="figure-value">37</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave d…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-6"><a class="item-title" href="https://huggingface.co/papers/2611.28732">Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts</a><p class="item-figure"><span class="figure-value">34</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models …</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+</ol>
+<details class="more"><summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary><ol class="items" style="--start: 6">
+<li class="item" id="huggingface-papers-daily-7"><a class="item-title" href="https://huggingface.co/papers/2611.34290">StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation</a><p class="item-figure"><span class="figure-value">28</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate contex…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-8"><a class="item-title" href="https://huggingface.co/papers/2611.31237">Let Vision-Language Models Generate Images through Their Representations</a><p class="item-figure"><span class="figure-value">27</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained vision-language models offers a way to build on already learned multimodal knowl…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-22T19:00:00Z">11-23 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-9"><a class="item-title" href="https://huggingface.co/papers/2611.34852">DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents</a><p class="item-figure"><span class="figure-value">25</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a rep…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+<li class="item" id="huggingface-papers-daily-10"><a class="item-title" href="https://huggingface.co/papers/2611.34693">ShowNow: Fine-Grained Speculative Streaming for Responsive World Models</a><p class="item-figure"><span class="figure-value">22</span><span class="figure-label">upvotes</span></p><details class="item-detail"><summary><span lang="en">Details</span><span lang="ko">자세히</span></summary><p class="item-excerpt">Interactive world models must generate video continuously while responding promptly to user actions. Real-time throughput alone leaves input latency unresolved: coarse generation blocks delay action updates, and generation after input adds work to the response path. We introduce…</p><p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p></details></li>
+</ol></details>
+</section>
+
+
+<!-- /slot -->
+    </div>
+
+    <div class="zone zone-projects">
+      <h2 class="zone-title"><span lang="en">Projects</span><span lang="ko">프로젝트</span></h2>
+      <!-- slot: personal -->
+<section class="producer" aria-labelledby="yui-repo"><div class="producer-lede"><div class="producer-top"><h3 class="producer-head" id="yui-repo">yui-repo</h3><span class="count">1</span></div><p class="producer-summary">YUI repository: 1 update in the last 24 hours, including closed issues, merged pull requests, features, and review requests for Youngwoo.</p>
+<!-- slot: intro:yui-repo lang=en -->
+<p class="intro" lang="en">One item is on record: <a href="#yui-repo-1">a feature issue</a> asking that the interface show which setting started a turn when the assistant speaks first. It is filed as a visibility-of-system-status concern and awaits scheduling by the maintainer.</p>
+<!-- /slot -->
+<!-- slot: intro:yui-repo lang=ko -->
+<p class="intro" lang="ko">기록된 항목은 한 건입니다. 비서가 먼저 말을 걸 때 어떤 설정이 그 차례를 시작했는지 화면에 표시해 달라는 <a href="#yui-repo-1">기능 이슈</a>입니다. 시스템 상태 가시성 문제로 등록되었으며, 관리자의 일정 결정을 기다리고 있습니다.</p>
+<!-- /slot -->
+</div>
+<ol class="items">
+<li class="item item-lead" id="yui-repo-1"><div class="lead-text"><a class="item-title" href="https://github.com/yw0nam/YUI/issues/1965">[feature] Show which trigger made her speak</a><p class="item-excerpt">## Work description &lt;!-- What is being built. One issue = one unit of work. --&gt; When she speaks first, nothing on screen says which setting started the turn. The user cannot tell why she spoke. This is a visibility-of-system-status problem (Nielsen heuristic 1). Eight settings o…</p><p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-11-28T05:03:15Z">11-28 14:03</time></p></div></li>
+</ol>
+</section>
+
+<!-- /slot -->
+    </div>
+  </main>
+
+  <nav class="days" aria-label="Other days">
+    <!-- slot: days -->
+<a class="prev" href="../../../../../reports/2026/11/W4/28/"><span class="day-label"><span lang="en">Previous day</span><span lang="ko">이전 날</span></span><span class="day-date">2026-11-28</span></a>
+<!-- /slot -->
+    <a class="all" href="../../../../../"><span class="day-date"><span lang="en">All days</span><span lang="ko">모든 날</span></span></a>
+    <a class="next" href="#" hidden><span class="day-label"><span lang="en">Next day</span><span lang="ko">다음 날</span></span><span class="day-date"></span></a>
+    <p class="next-none" hidden><span lang="en">No next day yet</span><span lang="ko">아직 다음 날이 없습니다</span></p>
+  </nav>
+
+</div>
+<script>
+  // The earliest of the next seven days that has a page; producers can skip days.
+  (function () {
+    var stamp = document.querySelector(".masthead time[datetime]");
+    var next = document.querySelector(".days .next");
+    var none = document.querySelector(".days .next-none");
+    if (!stamp || !next || !none) return;
+    var start = Date.parse(stamp.getAttribute("datetime").slice(0, 10) + "T00:00:00Z");
+    function folder(day) {
+      var week = Math.floor((Number(day.slice(8, 10)) - 1) / 7) + 1;
+      return "../../../../../reports/" + day.slice(0, 4) + "/" + day.slice(5, 7) + "/W" + week + "/" + day.slice(8, 10) + "/";
+    }
+    var days = [1, 2, 3, 4, 5, 6, 7].map(function (n) { return new Date(start + n * 864e5).toISOString().slice(0, 10); });
+    Promise.all(days.map(function (day) {
+      return fetch(folder(day), { method: "HEAD" }).then(function (r) { return r.ok ? day : null; }, function () { return null; });
+    })).then(function (found) {
+      var day = found.filter(Boolean)[0];
+      if (!day) { none.hidden = false; return; }
+      next.href = folder(day);
+      next.querySelector(".day-date").textContent = day;
+      next.hidden = false;
+    });
+  })();
+</script>
+</body>
+</html>
