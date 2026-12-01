@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="One day of the briefing, with the state of every source.">
+<!-- slot: title --><title>Briefing · 2026-12-02</title><!-- /slot -->
+<style id="lang-rule">body [lang]:not([lang="en"]) { display: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+KR:wght@500;600&family=Noto+Serif+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../../../../src/style.css">
+<script src="../../../../../src/lang.js"></script>
+</head>
+<body>
+<header class="runner container">
+  <a class="wordmark" href="../../../../../"><span lang="en">Daily briefing</span><span lang="ko">오늘의 브리핑</span></a>
+  <label class="lang-switch">
+    <select id="lang-select" aria-label="Language">
+      <!-- slot: languages -->
+          <option value="en">EN</option>
+          <option value="ko">KO</option>
+          <!-- /slot -->
+    </select>
+  </label>
+</header>
+
+<div class="page container">
+
+  <header class="front">
+    <div>
+      <div class="masthead">
+        <!-- slot: date lang=en -->
+    <div lang="en">
+      <h1>Wednesday, December 2</h1>
+      <p class="dateline"><time datetime="2026-12-02T08:17:22+09:00"><span>2026-12-02</span> <span>prepared at 08:17</span></time></p>
+    </div>
+    <!-- /slot -->
+        <!-- slot: date lang=ko -->
+    <div lang="ko">
+      <h1>12월 2일 수요일</h1>
+      <p class="dateline"><time datetime="2026-12-02T08:17:22+09:00"><span>2026-12-02</span> <span>08:17 작성</span></time></p>
+    </div>
+    <!-- /slot -->
+      </div>
+
+      <section class="lead" aria-label="Summary">
+        <!-- slot: summary lang=en -->
+    <div lang="en">
+      <p>The day's reports hold sixty items across four sections. The project's own activity centres on agent-plugin handling and plain-word renames of user-visible terms, with one fix for OpenClaw tool visibility. The news section is dominated by the Nvidia chief's congressional testimony, and the trending and papers sections lean towards agent tooling and video models.</p>
+      <p>No item awaits a decision from the report itself. One news feed is stale, so the world-news section may be incomplete.</p>
+    </div>
+    <!-- /slot -->
+        <!-- slot: summary lang=ko -->
+    <div lang="ko">
+      <p>오늘 보고서는 네 개 섹션에 걸쳐 항목 예순 건을 담고 있습니다. 프로젝트 자체의 활동은 에이전트 플러그인 처리와 사용자에게 보이는 용어의 쉬운 단어 이름 변경에 집중되어 있고, OpenClaw 도구 노출 수정 한 건이 포함됩니다. 뉴스 섹션은 엔비디아 최고경영자의 의회 증언이 중심이며, 인기 저장소와 논문 섹션은 에이전트 도구와 영상 모델 쪽으로 기웁니다.</p>
+      <p>보고서 자체로 결정이 필요한 항목은 없습니다. 뉴스 피드 한 곳이 지연 상태여서 세계 뉴스 섹션에 빠진 소식이 있을 수 있습니다.</p>
+    </div>
+    <!-- /slot -->
+      </section>
+    </div>
+
+    <aside class="ledger">
+      <nav class="contents" aria-label="Contents">
+        <!-- slot: contents -->
+    <ol>
+      <li><a href="#world-news"><span class="toc-name">world-news</span><span class="status status-stale"><span lang="en">stale</span><span lang="ko">지연</span></span><span class="toc-count">10</span></a></li>
+      <li><a href="#github-trending-daily"><span class="toc-name">github-trending-daily</span><span class="toc-count">10</span></a></li>
+      <li><a href="#huggingface-papers-daily"><span class="toc-name">huggingface-papers-daily</span><span class="toc-count">10</span></a></li>
+    </ol>
+    <p class="toc-zone"><span lang="en">Projects</span><span lang="ko">프로젝트</span></p>
+    <ol>
+      <li><a href="#yui-repo"><span class="toc-name">yui-repo</span><span class="toc-count">30</span></a></li>
+    </ol>
+    <!-- /slot -->
+      </nav>
+
+      <section class="health" aria-labelledby="attention">
+        <h2 id="attention"><span lang="en">Needs attention</span><span lang="ko">확인이 필요한 소스</span></h2>
+        <div class="notices">
+          <!-- slot: notices -->
+      <div class="notice">
+        <p class="notice-head"><span class="status status-stale"><span lang="en">Stale</span><span lang="ko">지연</span></span><span class="source-name"><span class="source-producer">world-news</span> cnn-topstories</span></p>
+        <p class="notice-detail"><span lang="en">No success on record</span><span lang="ko">성공 기록 없음</span></p>
+      </div>
+      <!-- /slot -->
+        </div>
+      </section>
+    </aside>
+  </header>
+
+  <main>
+    <div class="zone">
+      <!-- slot: producers -->
+      <section class="producer" aria-labelledby="world-news">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="world-news">world-news</h2><span class="count">10</span></div>
+          <p class="producer-summary">World news roundup: 10 items from 3 live feed(s)</p>
+          <!-- slot: intro:world-news lang=en -->
+          <p class="intro" lang="en">The Nvidia chief's congressional testimony on a suspected Chinese intelligence contact dominates the section, with <a href="#world-news-1">one report</a> and <a href="#world-news-3">a second on the questions he faces</a>. Elsewhere, <a href="#world-news-9">Ford is to end car production in Germany</a> and <a href="#world-news-8">a UN report cites possible war crimes in the Lebanon conflict</a>. One of the four feeds is stale, so coverage may be incomplete.</p>
+          <!-- /slot -->
+          <!-- slot: intro:world-news lang=ko -->
+          <p class="intro" lang="ko">엔비디아 최고경영자가 의회에서 중국 정보요원 의혹 인물과의 관계에 대해 증언한 소식이 이번 섹션의 중심입니다. <a href="#world-news-1">관련 보도</a>와 <a href="#world-news-3">그가 받을 질문을 다룬 기사</a>가 있습니다. 그 밖에 <a href="#world-news-9">포드의 독일 내 승용차 생산 종료</a>와 <a href="#world-news-8">레바논 분쟁에서 전쟁범죄 가능성을 지적한 유엔 보고서</a>가 눈에 띕니다. 피드 네 곳 중 한 곳이 지연 상태여서 빠진 소식이 있을 수 있습니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="world-news-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1">Huang says he did not give sensitive information to suspected Chinese spy</a>
+              <p class="item-excerpt">Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-01T17:20:27Z">02:20</time></p>
+            </div>
+          </li>
+          <li class="item" id="world-news-2">
+            <a class="item-title" href="https://www.ft.com/content/3dc57e6d-04e6-4947-a431-d9cf505592e6?syn-25a6b1a6=1">Trump and Huang can’t save each other</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:38:55Z">12-01 21:38</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Going all in on the Nvidia founder is the US president’s biggest gamble — and it might not pay off in post-midterm America</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-01T12:38:55Z">12-01 21:38</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-3">
+            <a class="item-title" href="https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1">The three crucial questions facing Jensen Huang on Capitol Hill</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T15:39:27Z">00:39</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Nvidia chief to be grilled on his extramarital relationship with alleged Chinese spy</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-01T15:39:27Z">00:39</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-4">
+            <a class="item-title" href="https://www.ft.com/content/27984602-8372-400f-a71f-cd9023f26aa8?syn-25a6b1a6=1">Trump’s big healthcare cuts begin to bite</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T11:00:01Z">12-01 20:00</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Democrats say reversing Medicaid reforms will be a top priority after midterm elections rout</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-01T11:00:01Z">12-01 20:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-5">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&amp;at_campaign=rss">Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T21:10:26Z">06:10</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T21:10:26Z">06:10</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-6">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss">Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T13:46:27Z">12-01 22:46</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Two churches are damaged, one heavily, with attackers leaving graffiti saying &quot;holy war&quot;.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T13:46:27Z">12-01 22:46</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="world-news-7">
+              <a class="item-title" href="https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&amp;at_campaign=rss">Spain's vote-winner vows to govern but not cling to power at all costs</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T15:36:57Z">00:36</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.</p>
+                <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T15:36:57Z">00:36</time></p>
+              </details>
+            </li>
+            <li class="item" id="world-news-8">
+              <a class="item-title" href="https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss">UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T17:47:29Z">02:47</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.</p>
+                <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T17:47:29Z">02:47</time></p>
+              </details>
+            </li>
+            <li class="item" id="world-news-9">
+              <a class="item-title" href="https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&amp;at_campaign=rss">Ford to end car production in Germany after more than 100 years</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T13:54:09Z">12-01 22:54</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.</p>
+                <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T13:54:09Z">12-01 22:54</time></p>
+              </details>
+            </li>
+            <li class="item" id="world-news-10">
+              <a class="item-title" href="https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&amp;at_campaign=rss">Discount retailer Poundstretcher up for sale, boss tells staff</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T22:23:25Z">07:23</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">The discount chain has been put on the market just days after the collapse of rival Poundland.</p>
+                <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-01T22:23:25Z">07:23</time></p>
+              </details>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="producer" aria-labelledby="github-trending-daily">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="github-trending-daily">github-trending-daily</h2><span class="count">10</span></div>
+          <p class="producer-summary">GitHub trending (daily): top 10 repos by stars</p>
+          <!-- slot: intro:github-trending-daily lang=en -->
+          <p class="intro" lang="en">Agent tooling leads the list: <a href="#github-trending-daily-1">a security-focused skill bundle for Claude Code</a> gained the most stars today, followed by <a href="#github-trending-daily-9">an editorial diagram-design kit</a> and <a href="#github-trending-daily-6">a web-data layer for agents</a>. <a href="#github-trending-daily-4">A from-scratch small-LLM training project</a> is the notable non-agent entry.</p>
+          <!-- /slot -->
+          <!-- slot: intro:github-trending-daily lang=ko -->
+          <p class="intro" lang="ko">에이전트 도구가 목록을 이끕니다. <a href="#github-trending-daily-1">Claude Code용 보안 점검 스킬 모음</a>이 오늘 가장 많은 별을 얻었고, <a href="#github-trending-daily-9">편집 디자인 중심의 다이어그램 키트</a>와 <a href="#github-trending-daily-6">에이전트용 웹 데이터 계층</a>이 뒤를 잇습니다. 에이전트와 거리가 있는 항목으로는 <a href="#github-trending-daily-4">소형 언어 모델을 처음부터 학습시키는 프로젝트</a>가 눈에 띕니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="github-trending-daily-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a>
+              <p class="item-figure"><span class="figure-value">1,590</span><span class="figure-label">stars today</span></p>
+              <p class="item-excerpt">A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. 31,659 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </div>
+          </li>
+          <li class="item" id="github-trending-daily-2">
+            <a class="item-title" href="https://github.com/obra/superpowers">obra/superpowers</a>
+            <p class="item-figure"><span class="figure-value">1,020</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">An agentic skills framework &amp; software development methodology that works. 330,532 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-3">
+            <a class="item-title" href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a>
+            <p class="item-figure"><span class="figure-value">617</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/. 69,399 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-4">
+            <a class="item-title" href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a>
+            <p class="item-figure"><span class="figure-value">696</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. 74,260 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-5">
+            <a class="item-title" href="https://github.com/cursor/plugins">cursor/plugins</a>
+            <p class="item-figure"><span class="figure-value">231</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Cursor plugin specification and official plugins. 20,841 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-6">
+            <a class="item-title" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a>
+            <p class="item-figure"><span class="figure-value">814</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 214,475 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="github-trending-daily-7">
+              <a class="item-title" href="https://github.com/nginx/nginx">nginx/nginx</a>
+              <p class="item-figure"><span class="figure-value">145</span><span class="figure-label">stars today</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">The official NGINX Open Source repository. 34,140 stars in all.</p>
+                <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="github-trending-daily-8">
+              <a class="item-title" href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a>
+              <p class="item-figure"><span class="figure-value">165</span><span class="figure-label">stars today</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. 13,465 stars in all.</p>
+                <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="github-trending-daily-9">
+              <a class="item-title" href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>
+              <p class="item-figure"><span class="figure-value">893</span><span class="figure-label">stars today</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. 77,126 stars in all.</p>
+                <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="github-trending-daily-10">
+              <a class="item-title" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>
+              <p class="item-figure"><span class="figure-value">754</span><span class="figure-label">stars today</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary. 78,901 stars in all.</p>
+                <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-01T23:00:03Z">08:00</time></p>
+              </details>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="producer" aria-labelledby="huggingface-papers-daily">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="huggingface-papers-daily">huggingface-papers-daily</h2><span class="count">10</span></div>
+          <p class="producer-summary">HuggingFace daily papers: top 10 of 50 today</p>
+          <!-- slot: intro:huggingface-papers-daily lang=en -->
+          <p class="intro" lang="en">Video work dominates: <a href="#huggingface-papers-daily-1">a study of whether temporal grounding helps video reasoning</a> leads with 68 upvotes, and <a href="#huggingface-papers-daily-2">streaming interactive video generation</a> follows. For agent builders, <a href="#huggingface-papers-daily-5">progress-aware distillation for multimodal agents</a> and <a href="#huggingface-papers-daily-6">a repository-scale coding benchmark</a> are the closest reads.</p>
+          <!-- /slot -->
+          <!-- slot: intro:huggingface-papers-daily lang=ko -->
+          <p class="intro" lang="ko">영상 관련 연구가 많습니다. <a href="#huggingface-papers-daily-1">시간적 근거 제시가 영상 추론에 도움이 되는지 묻는 연구</a>가 추천 68개로 선두이고, <a href="#huggingface-papers-daily-2">스트리밍 대화형 영상 생성</a> 연구가 뒤따릅니다. 에이전트 개발과 가까운 글은 <a href="#huggingface-papers-daily-5">멀티모달 에이전트를 위한 진행도 인식 증류</a>와 <a href="#huggingface-papers-daily-6">라이브러리 규모 코딩 벤치마크</a>입니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="huggingface-papers-daily-1">
+            <figure class="item-image"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37452.png" alt=""></figure>
+            <div class="lead-text">
+              <a class="item-title" href="https://huggingface.co/papers/2611.37452">When Does Temporal Grounding Help Video Reasoning?</a>
+              <p class="item-figure"><span class="figure-value">68</span><span class="figure-label">upvotes</span></p>
+              <p class="item-excerpt">Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we c…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-26T19:00:00Z">11-27 04:00</time></p>
+            </div>
+          </li>
+          <li class="item" id="huggingface-papers-daily-2">
+            <a class="item-title" href="https://huggingface.co/papers/2611.41909">Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</a>
+            <p class="item-figure"><span class="figure-value">53</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-3">
+            <a class="item-title" href="https://huggingface.co/papers/2611.41506">GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion</a>
+            <p class="item-figure"><span class="figure-value">34</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provi…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-4">
+            <a class="item-title" href="https://huggingface.co/papers/2611.41879">Vision in the Era of Agents: Toward Recursive Self-Improvement</a>
+            <p class="item-figure"><span class="figure-value">25</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where v…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-5">
+            <a class="item-title" href="https://huggingface.co/papers/2611.40952">Progress-Aware On-Policy Distillation for Multimodal Agents</a>
+            <p class="item-figure"><span class="figure-value">23</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents co…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-6">
+            <a class="item-title" href="https://huggingface.co/papers/2611.38050">NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature</a>
+            <p class="item-figure"><span class="figure-value">13</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challe…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-24T19:00:00Z">11-25 04:00</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="huggingface-papers-daily-7">
+              <a class="item-title" href="https://huggingface.co/papers/2611.41846">Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation</a>
+              <p class="item-figure"><span class="figure-value">13</span><span class="figure-label">upvotes</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill librar…</p>
+                <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="huggingface-papers-daily-8">
+              <a class="item-title" href="https://huggingface.co/papers/2611.41446">ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression</a>
+              <p class="item-figure"><span class="figure-value">13</span><span class="figure-label">upvotes</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries…</p>
+                <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="huggingface-papers-daily-9">
+              <a class="item-title" href="https://huggingface.co/papers/2611.41277">Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds</a>
+              <p class="item-figure"><span class="figure-value">13</span><span class="figure-label">upvotes</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers guide layout and camera motion with geometric proxies (such …</p>
+                <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-29T19:00:00Z">11-30 04:00</time></p>
+              </details>
+            </li>
+            <li class="item" id="huggingface-papers-daily-10">
+              <a class="item-title" href="https://huggingface.co/papers/2611.39795">RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning</a>
+              <p class="item-figure"><span class="figure-value">12</span><span class="figure-label">upvotes</span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex outputs in specialized, high-stakes domains. The Rubrics as Rewar…</p>
+                <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-28T19:00:00Z">11-29 04:00</time></p>
+              </details>
+            </li>
+          </ol>
+        </details>
+      </section>
+      <!-- /slot -->
+    </div>
+
+    <div class="zone zone-projects">
+      <h2 class="zone-title"><span lang="en">Projects</span><span lang="ko">프로젝트</span></h2>
+      <!-- slot: personal -->
+      <section class="producer" aria-labelledby="yui-repo">
+        <div class="producer-lede">
+          <div class="producer-top"><h3 class="producer-head" id="yui-repo">yui-repo</h3><span class="count">30</span></div>
+          <p class="producer-summary">YUI repository: 37 updates in the last 24 hours, including closed issues, merged pull requests, features, and review requests for Youngwoo.</p>
+          <!-- slot: intro:yui-repo lang=en -->
+          <p class="intro" lang="en">The project's activity centres on the agent-plugin path and user-facing naming. <a href="#yui-repo-1">A feature change</a> lets plugin servers resolve commands through the login PATH, and <a href="#yui-repo-3">a fix</a> keeps the OpenClaw channel tools directly visible under Tool Search, as reported in <a href="#yui-repo-2">the matching bug</a>. A series of renames to plain-word terms, such as <a href="#yui-repo-15">Settings visit and Stage spot</a>, was merged, and several setup-skill documentation pull requests landed alongside.</p>
+          <!-- /slot -->
+          <!-- slot: intro:yui-repo lang=ko -->
+          <p class="intro" lang="ko">프로젝트의 활동은 에이전트 플러그인 경로와 사용자에게 보이는 용어 정리에 집중되어 있습니다. <a href="#yui-repo-1">기능 변경 한 건</a>은 플러그인 서버가 로그인 셸의 PATH로 명령을 찾도록 하고, <a href="#yui-repo-3">수정 한 건</a>은 <a href="#yui-repo-2">해당 버그</a>에서 보고된 대로 OpenClaw 채널 도구가 Tool Search 아래에서도 직접 보이게 합니다. <a href="#yui-repo-15">Settings visit과 Stage spot</a> 등 쉬운 단어 이름으로의 변경이 병합되었고, 설정 스킬 문서 풀 리퀘스트도 여러 건 함께 반영되었습니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="yui-repo-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2234">feat: plugin servers resolve commands through the login PATH, skills serve sibling documents, yui.info reports the OS</a>
+              <p class="item-excerpt">## Summary Batch 1 of #2231: the parts of the agent-plugin path that work on their own today. Nothing here adds a way for an agent to install a plugin; that arrives with the Plugin request card in batch 2. ``` src-tauri/src/mcp_host/ ├── shell_path.rs (new) login-shell PATH read…</p>
+              <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-01T15:08:29Z">00:08</time></p>
+            </div>
+          </li>
+          <li class="item" id="yui-repo-2">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2230">[bug] OpenClaw: YUI's client tools are deferred behind Tool Search by default</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T15:07:19Z">00:07</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Symptoms On OpenClaw 2026.11.12 the YUI channel plugin's client tools are not shown to the model as direct tool schemas. They sit in the Tool Search catalog and must be searched and described before use. Affected tools: `generate_express`, `body_action`, `address_character`, …</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T15:07:19Z">00:07</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-3">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2233">fix: openclaw channel tools stay directly visible under Tool Search (#2230)</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T15:07:17Z">00:07</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary OpenClaw 2026.11.12 turns structured Tool Search on for embedded runs when `tools.toolSearch` is unset, and puts every plugin tool that does not declare `catalogMode: &quot;direct-only&quot;` into its catalog. YUI's five client tools then reached the model only as catalog entri…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T15:07:17Z">00:07</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-4">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2196">Relation growth: Character menu row and the Relation shift moment, mock</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T15:00:53Z">00:00</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Question What do the Character menu row and the Relation shift moment beside her look like? An interactive mock the owner operates, built from the references. Context: decisions in [Relation growth: what the user sees and gets as the relation grows](https://github.com/yw0nam/…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T15:00:53Z">00:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-5">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2086">[feature] Motion clips for the Settings stage: wave, cover_eyes, a yawn, a free thinking</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:48:11Z">12-01 21:48</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description Add the motion clips the Settings stage reactions and entry families name but the shipped app lacks. Each clip goes into `public/motions/` (tracked) through the Mixamo → `.vrma` route (`.claude/skills/mixamo-to-vrma`) and gets a `configs/motions.json` entry. …</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T12:48:11Z">12-01 21:48</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-6">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2046">She comes along: travel into the settings stage, dock, and come home</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:48:08Z">12-01 21:48</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Question Build the come-along: opening settings brings her from her spot to the settings window's stage area, docked; closing sends her home. - `comeAlong({ stageRect, page })` returns `docked` or `stayed`; `goHome()`; docking through `window_dock_attach`; the two windows exc…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T12:48:08Z">12-01 21:48</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>24<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="yui-repo-7">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/1971">[spike] Measure a monitor-sized transparent pet window on macOS and Windows</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:46:43Z">12-01 21:46</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Uncertainty / question Can a transparent, always-on-top window the size of a 4K monitor render the VRM at idle at 30 fps, and do clicks on its transparent pixels reach the app underneath? Pass criteria: 1. Idle GPU and CPU use is no more than 2x that of the current 400x600 pe…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T12:46:43Z">12-01 21:46</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-8">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/1975">[feature] Monitor crossing for the stage window</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:46:40Z">12-01 21:46</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Placeholder. Promote before work starts. Stage 3 of the roadmap in #1970. Goal: the character walks from one monitor to another while the stage window is in use. Known work (not yet scoped): - Re-cover the new monitor after a crossing. - Re-read the renderer …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T12:46:40Z">12-01 21:46</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-9">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/1974">[feature] Stage window: always-on monitor-sized pet window</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T12:46:37Z">12-01 21:46</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Placeholder. Promote before work starts. Stage 2 of the roadmap in #1970. Goal: an always-on, monitor-sized, transparent, always-on-top stage window. The character moves inside it as a render offset, not by OS window moves. Known work (not yet scoped): - The …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T12:46:37Z">12-01 21:46</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-10">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2228">docs: the Hermes desire and smoke-test skills keep each rule once and end every step on a check</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T11:58:50Z">12-01 20:58</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Prunes the other three Hermes skills for their agent reader, the same pass as #2227. `yui-desire-install` - Step 3's check greps `DESIRE_STATE_DIR`, the one optional variable. It now checks the two required ones and `terminal.env_passthrough`. The `DESIRE_CHAT_PLATFOR…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T11:58:50Z">12-01 20:58</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-11">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2227">docs: the Hermes setup skill keeps each rule once and ends every step on a check</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T11:50:09Z">12-01 20:50</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Prunes the Hermes setup skill for its agent reader. No command inside a code block changes. - `python3` leaves `prerequisites.commands` and the Windows convention: the bash path creates the key with `openssl` (#2224); the PowerShell block keeps `py -3`. - The cmd form…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T11:50:09Z">12-01 20:50</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-12">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2226">docs: the OpenClaw setup skill has the user run the install and the key line, and its config writes wait for approval</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T11:43:49Z">12-01 20:43</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary The OpenClaw setup skill now splits the work the way OpenClaw lets an agent do it: ``` step 1 install plugin agent -&gt; User (own terminal) then agent: plugins list step 2 port set agent exec -&gt; openclaw tool, user approves (&quot;Allow once&quot;) key create agent -&gt; User (own t…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T11:43:49Z">12-01 20:43</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-13">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2224">docs: the Hermes setup skill creates the key with openssl, which Hermes does not flag</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T11:27:44Z">12-01 20:27</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary The Hermes setup skill's key line now uses `openssl rand -hex 16` in place of `python3 -c 'import secrets; …'`. ``` - key=&quot;yui-$(python3 -c 'import secrets; print(secrets.token_hex(16))')&quot; &amp;&amp; [ ${#key} -eq 36 ] &amp;&amp; … + key=&quot;yui-$(openssl rand -hex 16)&quot; &amp;&amp; [ ${#key} -eq…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T11:27:44Z">12-01 20:27</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-14">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2222">[feature] Plain-word names: Settings visit, Stage spot, Status label, Instant reply, Entry set, Pronunciation list</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:56:33Z">12-01 17:56</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Owner decisions, 2026-12-01 (#2217), under the naming rule at the top of `GLOSSARY.md`. Six user-visible terms get plain-word names: | Old term | New term | Code forms | |---|---|---| | Come-along | Settings visit | `come-along` → `settings-visit`, `comeAlong…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:56:33Z">12-01 17:56</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-15">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2223">refactor!: plain-word names: Settings visit, Stage spot, Status label, Instant reply, Entry set, Pronunciation list</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:56:31Z">12-01 17:56</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Owner decisions (#2217, 2026-12-01), under the naming rule at the top of `GLOSSARY.md`: six terms for things the user sees get plain words. | Before | After | Code forms | |---|---|---| | Come-along | Settings visit | `ambient/come-along/` → `ambient/settings-visit/`,…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:56:31Z">12-01 17:56</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-16">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2217">Plain-word names for user-visible glossary terms</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:23:18Z">12-01 17:23</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Uncertainty / question Which glossary terms for things the user sees or feels get plain-word names under the naming rule of #2216? The rule (owner, 2026-12-01): a term for something the user sees or feels is a plain word a reader, a non-native English reader too, understands …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:23:18Z">12-01 17:23</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-17">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2209">[feature] Stage clips for head pat, chest/hips tap and idle</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:11:12Z">12-01 17:11</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Part of #2188 ## Work description Head pat, chest/hips tap and idle play a different clip (for idle, a different pool) at each relation stage: **closer** (bands warm, close), **neutral** (band neutral, today's clips) and **distant** (bands cold, hostile). The clips were picked b…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:11:12Z">12-01 17:11</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-18">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2221">feat: head pat, chest/hips tap and idle play clips per closeness</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:11:10Z">12-01 17:11</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Head pat, chest/hips tap and idle now play a clip, or for idle a pool, per **Closeness**: `closer` (attitude warm or close), `neutral`, `distant` (cold or hostile). The picks are the owner's, recorded in #2202 and #2209. **Head pat and tap clips** | Reaction | closer …</p>
+                <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:11:10Z">12-01 17:11</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-19">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2220">[feature] Connect a push agent by approving a pairing code instead of pasting its key</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T08:05:56Z">12-01 17:05</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description YUI connects to a push agent (OpenClaw, Hermes Agent) through that agent's own pairing instead of a pasted key. The decision and its facts are in #2214, in the conclusion comment. - **Client.** YUI makes its own key at random the first time a push connection …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T08:05:56Z">12-01 17:05</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-20">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2214">[spike] Connect a push agent without pasting its key</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T07:33:17Z">12-01 16:33</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Uncertainty / question Can a user connect YUI to their agent without copying the key by hand? Today the user does this for both push agents, OpenClaw and Hermes Agent: 1. Copy the prompt for their agent. 2. The agent runs the setup skill. 3. The user runs the key command in t…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T07:33:17Z">12-01 16:33</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-21">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2216">[feature] Relation terms in people's words: Band becomes Attitude, Closeness added</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T07:26:31Z">12-01 16:26</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Owner decisions, 2026-12-01: 1. **Naming rule, set at the top of `GLOSSARY.md`.** A character's relation to the user, or to another character, is treated as a relationship between two people, and its terms are the words people use about a relationship. A term…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T07:26:31Z">12-01 16:26</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-22">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2219">refactor!: relation terms in people's words: Band becomes Attitude, Closeness added</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T07:26:29Z">12-01 16:26</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Owner decisions (#2216, 2026-12-01). **Naming rule.** `GLOSSARY.md` gets a naming rule. A character's relation is named in the words people use about a relationship between two people. Anything the user sees or feels gets a plain word a non-native reader understands. …</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T07:26:29Z">12-01 16:26</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-23">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2211">[feature] Hermes platform plugin installs with hermes plugins install from the release tag</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T07:24:51Z">12-01 16:24</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description The Hermes platform plugin `yui` is installed with Hermes Agent's own plugin installer instead of the setup skill's download-and-copy step. Today `integrations/hermes/platform/yui/skills/yui-platform-install/SKILL.md` step 1 downloads the plugin from the rele…</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T07:24:51Z">12-01 16:24</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-24">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2218">docs: the Hermes platform plugin installs with hermes plugins install, pinned to the release commit</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T07:24:49Z">12-01 16:24</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary The Hermes setup skill now installs the yui platform plugin with Hermes's own plugin installer. Before this change, a Python script downloaded the release zip and copied the plugin folder. ``` SKILL.md step 1 (before) save yui_copy_plugin.py -&gt; python3 yui_copy_plugin…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T07:24:49Z">12-01 16:24</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-25">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2215">fix: the Connection page asks for the key and clears its done line on Change</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T06:32:55Z">12-01 15:32</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary This PR follows up #2213 on the Connection page. Since #2213 OpenClaw takes the same socket path as Hermes Agent. A storyboard walk of that path found one misleading label and one stale line, and the #2173 mock still showed the removed token path. This PR fixes those …</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T06:32:55Z">12-01 15:32</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-26">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2199">[feature] OpenClaw channel plugin: YUI's push transport on OpenClaw</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T05:18:22Z">12-01 14:18</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Build the OpenClaw channel plugin `yui` under `integrations/openclaw/channel/`, written in TypeScript. It serves YUI's push transport (`docs/reference/push-transport.md`) the same way the Hermes platform plugin does (`integrations/hermes/platform/yui/`). YUI …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T05:18:22Z">12-01 14:18</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-27">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2213">feat!: OpenClaw serves YUI's push transport through a channel plugin</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T05:18:21Z">12-01 14:18</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary OpenClaw now serves YUI's push transport through a TypeScript OpenClaw channel plugin. The plugin follows the Hermes platform plugin's design. The OpenClaw Responses route and the token setup path it alone used are removed. ``` integrations/openclaw/channel/ npm packa…</p>
+                <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-01T05:18:21Z">12-01 14:18</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-28">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2210">[feature] Motion rows show the motion id; wave and yawn clips renamed</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T05:17:15Z">12-01 14:17</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Work description Owner decisions, 2026-12-01: 1. **Motion descriptions are removed.** The one-line descriptions of what each clip looks like did not match the clips on screen, so they all go: the description text in `docs/guide/motions.md`, and the names and subtitles of the …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T05:17:15Z">12-01 14:17</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-29">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2212">feat: motion rows show the motion id; wave and yawn clips renamed to hi and stretch</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T05:17:14Z">12-01 14:17</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">## Summary Owner decisions (#2210, 2026-12-01). The per-motion descriptions did not match what the clips do on screen, so they are removed. Three clips are renamed to say what they show. - **Renames.** - `public/motions/{wave_01,wave_02,yawn}.vrma` → `{hi_01,hi_02,stretch}.vrma`…</p>
+                <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-01T05:17:14Z">12-01 14:17</time></p>
+              </details>
+            </li>
+            <li class="item" id="yui-repo-30">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2202">User motions: default clips for the closer and distant stages</a>
+              <p class="item-figure"><span class="figure-value"><time datetime="2026-12-01T04:46:35Z">12-01 13:46</time></span></p>
+              <details class="item-detail">
+                <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+                <p class="item-excerpt">Part of #2188 ## Question Which shipped clips play for head pat, chest/hips tap and idle at the closer stage (warm, close) and at the distant stage (cold, hostile)? Context: decided in [User motions: how a user or their agent adds clips and assigns them to a reaction and a Band …</p>
+                <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-01T04:46:35Z">12-01 13:46</time></p>
+              </details>
+            </li>
+          </ol>
+        </details>
+      </section>
+      <!-- /slot -->
+    </div>
+  </main>
+
+  <nav class="days" aria-label="Other days">
+    <!-- slot: days -->
+    <a class="prev" href="../../../../../reports/2026/12/W1/01/"><span class="day-label"><span lang="en">Previous day</span><span lang="ko">이전 날</span></span><span class="day-date">2026-12-01</span></a>
+    <!-- /slot -->
+    <a class="all" href="../../../../../"><span class="day-date"><span lang="en">All days</span><span lang="ko">모든 날</span></span></a>
+    <a class="next" href="#" hidden><span class="day-label"><span lang="en">Next day</span><span lang="ko">다음 날</span></span><span class="day-date"></span></a>
+    <p class="next-none" hidden><span lang="en">No next day yet</span><span lang="ko">아직 다음 날이 없습니다</span></p>
+  </nav>
+
+</div>
+<script>
+  // The earliest of the next seven days that has a page; producers can skip days.
+  (function () {
+    var stamp = document.querySelector(".masthead time[datetime]");
+    var next = document.querySelector(".days .next");
+    var none = document.querySelector(".days .next-none");
+    if (!stamp || !next || !none) return;
+    var start = Date.parse(stamp.getAttribute("datetime").slice(0, 10) + "T00:00:00Z");
+    function folder(day) {
+      var week = Math.floor((Number(day.slice(8, 10)) - 1) / 7) + 1;
+      return "../../../../../reports/" + day.slice(0, 4) + "/" + day.slice(5, 7) + "/W" + week + "/" + day.slice(8, 10) + "/";
+    }
+    var days = [1, 2, 3, 4, 5, 6, 7].map(function (n) { return new Date(start + n * 864e5).toISOString().slice(0, 10); });
+    Promise.all(days.map(function (day) {
+      return fetch(folder(day), { method: "HEAD" }).then(function (r) { return r.ok ? day : null; }, function () { return null; });
+    })).then(function (found) {
+      var day = found.filter(Boolean)[0];
+      if (!day) { none.hidden = false; return; }
+      next.href = folder(day);
+      next.querySelector(".day-date").textContent = day;
+      next.hidden = false;
+    });
+  })();
+</script>
+</body>
+</html>
