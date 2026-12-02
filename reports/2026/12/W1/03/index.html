@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="One day of the briefing, with the state of every source.">
+<!-- slot: title --><title>Briefing · 2026-12-03</title><!-- /slot -->
+<style id="lang-rule">body [lang]:not([lang="en"]) { display: none !important; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Noto+Sans+KR:wght@500;600&family=Noto+Serif+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../../../../src/style.css">
+<script src="../../../../../src/lang.js"></script>
+</head>
+<body>
+<header class="runner container">
+  <a class="wordmark" href="../../../../../"><span lang="en">Daily briefing</span><span lang="ko">오늘의 브리핑</span></a>
+  <label class="lang-switch">
+    <select id="lang-select" aria-label="Language">
+      <!-- slot: languages -->
+          <option value="en">EN</option>
+          <option value="ko">KO</option>
+          
+      <!-- /slot -->
+    </select>
+  </label>
+</header>
+
+<div class="page container">
+
+  <header class="front">
+    <div>
+      <div class="masthead">
+        <!-- slot: date lang=en -->
+    <div lang="en">
+      <h1>Thursday, December 3</h1>
+      <p class="dateline"><time datetime="2026-12-03T08:15:00+09:00"><span>2026-12-03</span> <span>prepared at 08:15</span></time></p>
+    </div>
+    <!-- /slot -->
+        <!-- slot: date lang=ko -->
+    <div lang="ko">
+      <h1>12월 3일 목요일</h1>
+      <p class="dateline"><time datetime="2026-12-03T08:15:00+09:00"><span>2026-12-03</span> <span>08:15 작성</span></time></p>
+    </div>
+    <!-- /slot -->
+      </div>
+
+      <section class="lead" aria-label="Summary">
+        <!-- slot: summary lang=en -->
+    <div lang="en">
+      <p>The project saw 28 updates over the last 24 hours, dominated by the React rollout (the character menu port, an error boundary for every React root and written conventions) and a series of test refactors that replace call assertions and internal mocks with observable-state checks. Smaller changes cover a relation-shift indicator, two OpenClaw channel fixes and plugin management through the agent. No review request is listed for the maintainer today.</p>
+      <p>In the general sections, the news centres on congressional scrutiny of Nvidia and on Ukraine and NATO security, GitHub trending is led by a bug-hunting skill bundle for Claude Code, and the top paper concerns agent harnesses. One source needs a look: the CNN top-stories feed in world-news is stale and has no success on record, so that section is built from three live feeds.</p>
+    </div>
+    <!-- /slot -->
+        <!-- slot: summary lang=ko -->
+    <div lang="ko">
+      <p>프로젝트에는 지난 24시간 동안 28건의 업데이트가 있었습니다. 대부분은 React 전환 작업(캐릭터 메뉴 이식, 모든 React 루트의 오류 경계, 문서화된 규칙)과, 호출 단언과 내부 모킹을 관찰 가능한 상태 검증으로 바꾸는 테스트 리팩터링입니다. 그 밖에 관계 변화 표시, OpenClaw 채널 수정 두 건, 에이전트를 통한 플러그인 관리가 포함됩니다. 오늘 관리자에게 요청된 검토는 없습니다.</p>
+      <p>일반 섹션에서는 뉴스가 엔비디아에 대한 미 의회의 추궁과 우크라이나·NATO 안보에 집중되어 있고, GitHub 트렌딩 1위는 Claude Code용 버그 헌팅 스킬 모음이며, 논문 1위는 에이전트 하네스를 다룹니다. 확인이 필요한 소스는 하나입니다. world-news의 CNN 주요 뉴스 피드가 지연 상태이고 성공 기록이 없어, 이 섹션은 라이브 피드 세 곳으로 구성되었습니다.</p>
+    </div>
+    <!-- /slot -->
+      </section>
+    </div>
+
+    <aside class="ledger">
+      <nav class="contents" aria-label="Contents">
+        <!-- slot: contents -->
+    <ol>
+      <li><a href="#world-news"><span class="toc-name">world-news</span><span class="status status-stale"><span lang="en">stale</span><span lang="ko">지연</span></span><span class="toc-count">10</span></a></li>
+      <li><a href="#github-trending-daily"><span class="toc-name">github-trending-daily</span><span class="toc-count">10</span></a></li>
+      <li><a href="#huggingface-papers-daily"><span class="toc-name">huggingface-papers-daily</span><span class="toc-count">10</span></a></li>
+    </ol>
+    <p class="toc-zone"><span lang="en">Projects</span><span lang="ko">프로젝트</span></p>
+    <ol>
+      <li><a href="#yui-repo"><span class="toc-name">yui-repo</span><span class="toc-count">28</span></a></li>
+    </ol>
+    
+      <!-- /slot -->
+      </nav>
+
+      <section class="health" aria-labelledby="attention">
+        <h2 id="attention"><span lang="en">Needs attention</span><span lang="ko">확인이 필요한 소스</span></h2>
+        <div class="notices">
+          <!-- slot: notices -->
+      <div class="notice">
+        <p class="notice-head"><span class="status status-stale"><span lang="en">Stale</span><span lang="ko">지연</span></span><span class="source-name"><span class="source-producer">world-news</span> cnn-topstories</span></p>
+        <p class="notice-detail"><span lang="en">No success on record</span><span lang="ko">성공 기록 없음</span></p>
+      </div>
+      
+      <!-- /slot -->
+        </div>
+      </section>
+    </aside>
+  </header>
+
+  <main>
+    <div class="zone">
+      <!-- slot: producers -->
+      <section class="producer" aria-labelledby="world-news">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="world-news">world-news</h2><span class="count">10</span></div>
+          <p class="producer-summary">World news roundup: 10 items from 3 live feed(s)</p>
+          <!-- slot: intro:world-news lang=en -->
+          <p class="intro" lang="en">Congressional scrutiny of Nvidia leads: <a href="#world-news-1">the chief executive was criticised as naive about China espionage</a>, and <a href="#world-news-2">the general counsel faces questions over suspected chip smuggling</a>. On security, <a href="#world-news-5">the US Secretary of State warned that the Ukraine war risks spreading</a>, and <a href="#world-news-6">a German embassy building in Kyiv was damaged in Russian attacks</a>. The CNN feed is stale, so coverage may be incomplete.</p>
+          <!-- /slot -->
+          <!-- slot: intro:world-news lang=ko -->
+          <p class="intro" lang="ko">엔비디아에 대한 미 의회의 추궁이 먼저입니다. <a href="#world-news-1">최고경영자가 중국 스파이 문제에 안이했다는 비판</a>이 나왔고, <a href="#world-news-2">법률 총괄은 반도체 밀수 의혹에 대한 질문을 받고 있습니다</a>. 안보 분야에서는 <a href="#world-news-5">미 국무장관이 우크라이나 전쟁이 다른 나라로 번질 수 있다고 경고했고</a>, <a href="#world-news-6">키이우의 독일 대사관 건물이 러시아 공격으로 피해를 입었습니다</a>. CNN 피드가 지연 상태라 보도 범위가 불완전할 수 있습니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="world-news-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?syn-25a6b1a6=1">Huang vows to ‘keep national security in mind’ after Washington grilling</a>
+              
+              <p class="item-excerpt">Top Republican says Nvidia boss was ‘very naive’ about China espionage as Congress demands details of affair with alleged spy</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-02T21:01:18Z">06:01</time></p>
+            </div>
+          </li>
+          <li class="item" id="world-news-2">
+            <a class="item-title" href="https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1">Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T11:17:40Z">12-02 20:17</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-02T11:17:40Z">12-02 20:17</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-3">
+            <a class="item-title" href="https://www.ft.com/content/cc037ac6-3cc3-43bd-b759-a81a58722028?syn-25a6b1a6=1">The six deals that shaped Buffett’s career</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T07:33:28Z">12-02 16:33</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">How the billionaire’s savvy dealmaking built Berkshire Hathaway into an empire</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-02T07:33:28Z">12-02 16:33</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-4">
+            <a class="item-title" href="https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1">Death of a law firm</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T05:00:03Z">12-02 14:00</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">How a Wall Street legal empire imploded</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.ft.com</span><time datetime="2026-12-02T05:00:03Z">12-02 14:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-5">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&amp;at_campaign=rss">Rubio warns Ukraine war risks spreading into other countries</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T17:43:20Z">02:43</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The US Secretary of State was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T17:43:20Z">02:43</time></p>
+            </details>
+          </li>
+          <li class="item" id="world-news-6">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&amp;at_campaign=rss">German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T22:23:32Z">07:23</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Ukraine's President Volodymyr Zelensky describes drone strikes as &quot;absolutely deliberate, brazen and vile Russian terror&quot;.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T22:23:32Z">07:23</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="world-news-7">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss">South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T14:53:53Z">12-02 23:53</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T14:53:53Z">12-02 23:53</time></p>
+            </details>
+          </li>
+            <li class="item" id="world-news-8">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&amp;at_campaign=rss">US considering new Arctic strategy that would push allies to ramp up security spending</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T10:18:44Z">12-02 19:18</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T10:18:44Z">12-02 19:18</time></p>
+            </details>
+          </li>
+            <li class="item" id="world-news-9">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&amp;at_campaign=rss">Decision on Rosebank oil field likely to be pushed into next year</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T22:37:03Z">07:37</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T22:37:03Z">07:37</time></p>
+            </details>
+          </li>
+            <li class="item" id="world-news-10">
+            <a class="item-title" href="https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&amp;at_campaign=rss">Open second bank account in case of cyber shutdown, Britons told</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T14:48:03Z">12-02 23:48</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The AI minister tells the BBC people should consider having two bank accounts as a precaution.</p>
+              <p class="item-meta"><span class="item-kind">news</span><span class="item-host">www.bbc.co.uk</span><time datetime="2026-12-02T14:48:03Z">12-02 23:48</time></p>
+            </details>
+          </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="producer" aria-labelledby="github-trending-daily">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="github-trending-daily">github-trending-daily</h2><span class="count">10</span></div>
+          <p class="producer-summary">GitHub trending (daily): top 10 repos by stars</p>
+          <!-- slot: intro:github-trending-daily lang=en -->
+          <p class="intro" lang="en"><a href="#github-trending-daily-1">A Claude Code skill bundle for bug hunting</a> gained the most stars today, 1,593. <a href="#github-trending-daily-6">Firecrawl</a> and <a href="#github-trending-daily-9">a diagram design toolkit for coding agents</a> follow with large daily gains, and <a href="#github-trending-daily-4">a project for training a 64M-parameter model in two hours</a> is the one most relevant to model training.</p>
+          <!-- /slot -->
+          <!-- slot: intro:github-trending-daily lang=ko -->
+          <p class="intro" lang="ko"><a href="#github-trending-daily-1">버그 헌팅용 Claude Code 스킬 모음</a>이 오늘 별 1,593개로 가장 많이 늘었습니다. <a href="#github-trending-daily-6">Firecrawl</a>과 <a href="#github-trending-daily-9">코딩 에이전트용 다이어그램 디자인 도구</a>가 뒤를 잇고, 모델 학습과 가장 관련이 깊은 항목은 <a href="#github-trending-daily-4">두 시간 만에 64M 모델을 처음부터 학습하는 프로젝트</a>입니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="github-trending-daily-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a>
+              <p class="item-figure"><span class="figure-value">1,593</span><span class="figure-label">stars today</span></p>
+              <p class="item-excerpt">A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. 33,089 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </div>
+          </li>
+          <li class="item" id="github-trending-daily-2">
+            <a class="item-title" href="https://github.com/obra/superpowers">obra/superpowers</a>
+            <p class="item-figure"><span class="figure-value">975</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">An agentic skills framework &amp; software development methodology that works. 331,390 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-3">
+            <a class="item-title" href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a>
+            <p class="item-figure"><span class="figure-value">578</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/. 69,937 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-4">
+            <a class="item-title" href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a>
+            <p class="item-figure"><span class="figure-value">557</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. 74,786 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-5">
+            <a class="item-title" href="https://github.com/cursor/plugins">cursor/plugins</a>
+            <p class="item-figure"><span class="figure-value">232</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Cursor plugin specification and official plugins. 21,065 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="github-trending-daily-6">
+            <a class="item-title" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a>
+            <p class="item-figure"><span class="figure-value">842</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 215,351 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="github-trending-daily-7">
+            <a class="item-title" href="https://github.com/nginx/nginx">nginx/nginx</a>
+            <p class="item-figure"><span class="figure-value">130</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The official NGINX Open Source repository. 34,250 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="github-trending-daily-8">
+            <a class="item-title" href="https://github.com/openvinotoolkit/openvino">openvinotoolkit/openvino</a>
+            <p class="item-figure"><span class="figure-value">157</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">OpenVINO™ is an open source toolkit for optimizing and deploying AI inference. 13,602 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="github-trending-daily-9">
+            <a class="item-title" href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>
+            <p class="item-figure"><span class="figure-value">807</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. 77,852 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="github-trending-daily-10">
+            <a class="item-title" href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>
+            <p class="item-figure"><span class="figure-value">691</span><span class="figure-label">stars today</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources. 79,539 stars in all.</p>
+              <p class="item-meta"><span class="item-kind">repo_trending</span><span class="item-host">github.com</span><time datetime="2026-12-02T23:00:04Z">08:00</time></p>
+            </details>
+          </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="producer" aria-labelledby="huggingface-papers-daily">
+        <div class="producer-lede">
+          <div class="producer-top"><h2 class="producer-head" id="huggingface-papers-daily">huggingface-papers-daily</h2><span class="count">10</span></div>
+          <p class="producer-summary">HuggingFace daily papers: top 10 of 50 today</p>
+          <!-- slot: intro:huggingface-papers-daily lang=en -->
+          <p class="intro" lang="en"><a href="#huggingface-papers-daily-1">The paper on agent harnesses and the Bitter Lesson</a> leads with 140 upvotes, well ahead of the rest. <a href="#huggingface-papers-daily-2">A study on evolving evaluators for open-ended tasks</a> and <a href="#huggingface-papers-daily-6">a graph-based context management method for long-horizon agents</a> are the closest to agent infrastructure work.</p>
+          <!-- /slot -->
+          <!-- slot: intro:huggingface-papers-daily lang=ko -->
+          <p class="intro" lang="ko"><a href="#huggingface-papers-daily-1">에이전트 하네스와 쓴 교훈을 다룬 논문</a>이 추천 140개로 다른 논문보다 크게 앞섭니다. <a href="#huggingface-papers-daily-2">개방형 과제용 평가자 진화 연구</a>와 <a href="#huggingface-papers-daily-6">장기 에이전트를 위한 그래프 기반 컨텍스트 관리</a>가 에이전트 인프라 작업과 가장 가깝습니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="huggingface-papers-daily-1">
+            <figure class="item-image"><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02442.png" alt=""></figure>
+            <div class="lead-text">
+              <a class="item-title" href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a>
+              <p class="item-figure"><span class="figure-value">140</span><span class="figure-label">upvotes</span></p>
+              <p class="item-excerpt">The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to appr…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </div>
+          </li>
+          <li class="item" id="huggingface-papers-daily-2">
+            <a class="item-title" href="https://huggingface.co/papers/2612.02431">EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback</a>
+            <p class="item-figure"><span class="figure-value">62</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better …</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-3">
+            <a class="item-title" href="https://huggingface.co/papers/2612.02356">Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem</a>
+            <p class="item-figure"><span class="figure-value">57</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here w…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-4">
+            <a class="item-title" href="https://huggingface.co/papers/2611.39488">DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing</a>
+            <p class="item-figure"><span class="figure-value">20</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DO…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-28T19:00:00Z">11-29 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-5">
+            <a class="item-title" href="https://huggingface.co/papers/2611.36206">ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes</a>
+            <p class="item-figure"><span class="figure-value">19</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation. Coding agents offer a flexible way to build and edit these scenes through executable programs that describe geometry, appearance, and layout. These tasks, however, require not only execu…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-25T19:00:00Z">11-26 04:00</time></p>
+            </details>
+          </li>
+          <li class="item" id="huggingface-papers-daily-6">
+            <a class="item-title" href="https://huggingface.co/papers/2612.01681">Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents</a>
+            <p class="item-figure"><span class="figure-value">16</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in t…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>4<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="huggingface-papers-daily-7">
+            <a class="item-title" href="https://huggingface.co/papers/2612.01153">Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors</a>
+            <p class="item-figure"><span class="figure-value">15</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by co…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="huggingface-papers-daily-8">
+            <a class="item-title" href="https://huggingface.co/papers/2612.00750">Agentic Group Evolution For Frontier Scientific Discovery</a>
+            <p class="item-figure"><span class="figure-value">11</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it s…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-30T19:00:00Z">12-01 04:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="huggingface-papers-daily-9">
+            <a class="item-title" href="https://huggingface.co/papers/2611.39630">Steering What VLMs Should See Beyond the Limits of Prompting</a>
+            <p class="item-figure"><span class="figure-value">11</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a natural way to steer such biases. We investigate the opportunities and limits …</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-28T19:00:00Z">11-29 04:00</time></p>
+            </details>
+          </li>
+            <li class="item" id="huggingface-papers-daily-10">
+            <a class="item-title" href="https://huggingface.co/papers/2611.36272">Diff4Diff: Differential Activation Quantization for Diffusion Transformers</a>
+            <p class="item-figure"><span class="figure-value">11</span><span class="figure-label">upvotes</span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generation quality. We identify a source of this degradation in classifier-free guidan…</p>
+              <p class="item-meta"><span class="item-kind">paper</span><span class="item-host">huggingface.co</span><time datetime="2026-11-25T19:00:00Z">11-26 04:00</time></p>
+            </details>
+          </li>
+          </ol>
+        </details>
+      </section>
+      
+      <!-- /slot -->
+    </div>
+
+    <div class="zone zone-projects">
+      <h2 class="zone-title"><span lang="en">Projects</span><span lang="ko">프로젝트</span></h2>
+      <!-- slot: personal -->
+      <section class="producer" aria-labelledby="yui-repo">
+        <div class="producer-lede">
+          <div class="producer-top"><h3 class="producer-head" id="yui-repo">yui-repo</h3><span class="count">28</span></div>
+          <p class="producer-summary">YUI repository: 28 updates in the last 24 hours, including closed issues, merged pull requests, features, and review requests for Youngwoo.</p>
+          <!-- slot: intro:yui-repo lang=en -->
+          <p class="intro" lang="en">The React rollout dominates: <a href="#yui-repo-2">the character menu now renders with React</a>, <a href="#yui-repo-4">every React root sits inside an error boundary</a>, and <a href="#yui-repo-5">written conventions</a> were added, with <a href="#yui-repo-14">a spike on the remaining imperative UI</a> opened. A run of test refactors follows, from <a href="#yui-repo-7">composing-file tests</a> to <a href="#yui-repo-16">literal expected values</a>. Feature work includes <a href="#yui-repo-20">the relation-shift indicator</a>, <a href="#yui-repo-24">an OpenClaw Claude CLI tool fix</a> and <a href="#yui-repo-28">plugin management behind one Allow</a>. No review request awaits the maintainer.</p>
+          <!-- /slot -->
+          <!-- slot: intro:yui-repo lang=ko -->
+          <p class="intro" lang="ko">React 전환이 중심입니다. <a href="#yui-repo-2">캐릭터 메뉴가 React로 렌더링</a>되고, <a href="#yui-repo-4">모든 React 루트가 오류 경계 안에서 동작</a>하며, <a href="#yui-repo-5">문서화된 규칙</a>이 추가되었고, <a href="#yui-repo-14">남은 명령형 UI에 대한 스파이크</a>가 열렸습니다. 이어서 <a href="#yui-repo-7">조합 파일 테스트</a>부터 <a href="#yui-repo-16">리터럴 기대값</a>까지 테스트 리팩터링이 이어집니다. 기능 작업으로는 <a href="#yui-repo-20">관계 변화 표시</a>, <a href="#yui-repo-24">OpenClaw Claude CLI 도구 수정</a>, <a href="#yui-repo-28">한 번의 허용으로 하는 플러그인 관리</a>가 있습니다. 관리자에게 요청된 검토는 없습니다.</p>
+          <!-- /slot -->
+        </div>
+        <ol class="items">
+          <li class="item item-lead" id="yui-repo-1">
+            <div class="lead-text">
+              <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2263">[feature] React rollout: the character menu renders with React on Base UI Menu</a>
+              
+              <p class="item-excerpt">## Work description D-143. `src/ui/character-menu` (755 lines in DOM-touching files; 488 DOM-free: items, layout, keys, glyphs) renders with React in its own window (`src/windows/character-menu-main.ts`), on Base UI Menu / Context Menu where they fit. The window placement (`plan…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T15:09:06Z">00:09</time></p>
+            </div>
+          </li>
+          <li class="item" id="yui-repo-2">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2275">refactor: the Character menu renders with React</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T15:09:04Z">00:09</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary The Character menu now renders with React, inside its own root, and looks and behaves as before. Before the port, `createCharacterMenu` built every node by hand. Now it keeps its controller and draws through one snapshot store: ``` createCharacterMenu (facade: phase m…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T15:09:04Z">00:09</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-3">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2256">[feature] Each React root renders inside an error boundary</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T13:45:40Z">12-02 22:45</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description #1984 decided one error boundary per React root, but `src` has none (`git grep -nE 'ErrorBoundary|componentDidCatch|getDerivedStateFromError' -- src` returns 0 on main 071bbcff7). The roots today: `src/ui/quick-controls/quick-controls.ts:698`, `src/ui/setting…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T13:45:40Z">12-02 22:45</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-4">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2274">feat: each React root renders inside an error boundary</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T13:45:39Z">12-02 22:45</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary Every React root mounts through one helper, `mountReactRoot`, which renders it inside one `react-error-boundary` boundary. A render error shows a fallback in that root and logs `render_failed`; the rest of the window keeps working. ``` src/ui/react-root/ mount-react-r…</p>
+              <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-02T13:45:39Z">12-02 22:45</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-5">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2273">docs: React conventions for components, hooks and facades</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T12:44:25Z">12-02 21:44</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary Written React conventions for the rest of the React rollout, centred on component separation and reuse, plus the CI checks that hold them. ``` docs/agent-guide/react.md new: 13 sections (separation, reuse, layout, shape, facade, state, effects, refs, styling, islands,…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T12:44:25Z">12-02 21:44</time></p>
+            </details>
+          </li>
+          <li class="item" id="yui-repo-6">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2247">[feature] Composing-file tests pass YUI modules through deps instead of vi.mock (windows/*-main, wire-locomotion, wire-voice-pipeline)</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:57:23Z">12-02 17:57</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description Tests of the composing files mock the repo's own modules with `vi.mock` instead of passing them in through `deps`. `docs/agent-guide/testing.md:40` (rule 10) limits `vi.mock` to modules a test cannot pass in (`@tauri-apps/*`, `openai`, browser audio, WebGL), …</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:57:23Z">12-02 17:57</time></p>
+            </details>
+          </li>
+        </ol>
+        <details class="more">
+          <summary><span>22<span lang="en">&nbsp;more</span><span lang="ko">개 더 보기</span></span></summary>
+          <ol class="items" style="--start: 6">
+            <li class="item" id="yui-repo-7">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2270">test: composing-file tests run real modules instead of mocking them</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:57:22Z">12-02 17:57</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary Tests of seven composing files stop mocking the repo's own modules. They run the real collaborators and observe the DOM, the Tauri and network boundaries, and the handle (`docs/agent-guide/testing.md` § Seams, rule 10). No production line changes. ```diff src/windows/…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:57:22Z">12-02 17:57</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-8">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2248">[feature] The five call-heavy test files assert observable state, keeping call checks at boundaries</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:47:58Z">12-02 17:47</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description The largest call-heavy test files assert how a module works (which injected function it called, how often, with what) more than what the user or a caller observes. The tdd standard prefers observable results; a call assertion is right only at a true boundary …</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:47:58Z">12-02 17:47</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-9">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2269">test: surfaces-router routes through a per-side op log</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:47:42Z">12-02 17:47</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `surfaces-router.test.ts` records one ordered op log per side and routes through `it.each` tables, instead of spying each method (`docs/agent-guide/testing.md` § Seams). The three sides (pet `local`, popped `remote`, unified `stream`) are the router's boundaries, so t…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:47:42Z">12-02 17:47</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-10">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2268">test: climber asserts where she goes and what she plays</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:47:29Z">12-02 17:47</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `climber.test.ts` asserts where she goes and what she plays (harness state and the ordered start/sit/end list) instead of which injected function was called (`docs/agent-guide/testing.md` § Seams). ```diff createClimber(deps) - expect(deps.onStart).toHaveBeenCalledWit…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:47:29Z">12-02 17:47</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-11">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2267">test: backend-caller stream tests assert ordered output and the outcome</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:41:54Z">12-02 17:41</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `backend-caller.stream.test.ts` asserts the turn's ordered output and its outcome instead of per-call spies (`docs/agent-guide/testing.md` § Seams). ```diff createBackendCaller(deps).call(turn) - expect(turnOutput.cue).toHaveBeenCalledWith(…) # 105 call assertions - e…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:41:54Z">12-02 17:41</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-12">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2266">test: percher asserts its ordered trace instead of each call</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:41:41Z">12-02 17:41</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `percher.test.ts` asserts the percher's ordered port output once per scenario instead of one spy per call (`docs/agent-guide/testing.md` § Seams). The percher exposes no state, so its output is its ports. ```diff createPercher(deps) - expect(walker.walkTo).toHaveBeenC…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:41:41Z">12-02 17:41</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-13">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2265">test: speech-playback runs the real pipeline over a fake synth and sink</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:37:39Z">12-02 17:37</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `speech-playback.test.ts` drives the real `tts-pipeline` over a fake synth (network) and a fake `AudioSink` (speakers) instead of a stubbed pipeline, and reads state fakes instead of spies (`docs/agent-guide/testing.md` § Seams). ```diff createSpeechPlayback(options) …</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:37:39Z">12-02 17:37</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-14">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2252">[spike] React rollout for the remaining imperative UI: shared surfaces, pet and message windows, unified window, character menu</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:29:41Z">12-02 17:29</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Uncertainty / question The React rollout (#1995, #2002) moved the form-heavy windows (settings, Threads, devtools) and stopped there. #2031 left the unified window vanilla (D-22), and #1995 kept &quot;the pet window, `renderer`, `ambient`, `dispatcher` and `io` imperative&quot;. The ow…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:29:41Z">12-02 17:29</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-15">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2251">[feature] Nine tests compare against literals instead of production constants</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:20:07Z">12-02 17:20</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description `docs/agent-guide/testing.md` rule 5 says an expected value is a literal; a value read from a production constant moves with that code. Measured on main at 80f67c877, nine test files compare against an exported production constant (`toBe`/`toEqual`/`toBeClose…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:20:07Z">12-02 17:20</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-16">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2254">test: expected values are literals, not production constants</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:20:05Z">12-02 17:20</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary Expected values in nine test files are literals instead of the production constants they pin (`docs/agent-guide/testing.md` rule 5). Calls under test are unchanged; inputs built from a constant stay. ```diff -expect(stepFactor(-100)).toBeCloseTo(RESIZE_STEP, 9); +expe…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:20:05Z">12-02 17:20</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-17">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2250">[feature] testing.md states the tdd seams, and a concept rule stops new internal vi.mock</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:18:48Z">12-02 17:18</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description `docs/agent-guide/testing.md` states most of the tdd standard, but four parts are missing, and nothing stops a new test from mocking a YUI module with `vi.mock`. Measured on main at 80f67c877: 57 test files hold 163 `vi.mock`/`vi.doMock` calls on a relative r…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:18:48Z">12-02 17:18</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-18">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2253">docs: testing.md states the tdd seams, and a concept rule stops new internal vi.mock</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T08:18:46Z">12-02 17:18</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `testing.md` states the tdd seams, and a new `test-deps` concept rule stops new internal `vi.mock` calls. ```diff docs/agent-guide/testing.md + ## Seams # agreed seams; observe return values, exposed state, boundary-fake state; + # one ordered list per scenario; compo…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T08:18:46Z">12-02 17:18</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-19">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2235">[feature] Relation shift: heart-count attitude icon, the Character menu row, and a staging per transition</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:59:42Z">12-02 11:59</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">Part of #2188 ## Work description Make a change in her Relation toward the user visible and felt, as decided in #2196 (resolution comment there), on top of #2190: - a heart-count attitude icon that replaces the 5-segment bar glyph everywhere; - one line under her name plate in t…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:59:42Z">12-02 11:59</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-20">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2237">feat: a relation shift toward the user shows as a heart-count icon, a menu line and a staging per transition</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:59:40Z">12-02 11:59</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary A Relation shift toward the user is now something she shows: - The attitude is a heart-count icon everywhere, replacing the bar glyph. - The Character menu shows a line under her name. - Her pet window plays one effects-only staging per transition. - A shift the backe…</p>
+              <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:59:40Z">12-02 11:59</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-21">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2243">[feature] OpenClaw channel: YUI's speaking rules reach every agent through the channel's formatting hints</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:52:13Z">12-02 11:52</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description An OpenClaw agent with no YUI persona gets no YUI speaking rules. On 2026-12-02 a bare OpenClaw agent on Sonnet 5.5 (Claude CLI runtime, with #2242's channel) had `generate_express` available. It never searched for or called it, so every speech segment carrie…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:52:13Z">12-02 11:52</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-22">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2244">feat: the OpenClaw channel gives agent turns into a YUI chat YUI's speaking rules (#2243)</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:52:11Z">12-02 11:52</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary An OpenClaw agent with no YUI persona got no YUI speaking rules, so it never used `generate_express`. The Hermes plugin covers that case with `_PLATFORM_HINT`; the OpenClaw channel had nothing. The channel now declares `agentPrompt.inboundFormattingHints`, and OpenCla…</p>
+              <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:52:11Z">12-02 11:52</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-23">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2241">[bug] OpenClaw Claude CLI runtime: YUI's tools never reach the model (nativeChannelId missing on the CLI path)</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:51:46Z">12-02 11:51</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Symptoms On OpenClaw's Claude CLI runtime, none of YUI's client tools reach the model: `generate_express`, `rate_relation`, `yui_run`, `address_character` and `body_action`. She replies as text only. Her expressions and motions never play, she never rates a relation, and the …</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:51:46Z">12-02 11:51</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-24">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2242">fix: OpenClaw's Claude CLI runtime gets YUI's tools, by finding a run's chat through its own session (#2241)</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:51:44Z">12-02 11:51</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary On OpenClaw's Claude CLI runtime, YUI's tools never reached the model. OpenClaw calls the channel's tool factory without `nativeChannelId` on that path (openclaw/openclaw#200186), and the factory returned no tools without it. With this change, a YUI run that carries n…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:51:44Z">12-02 11:51</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-25">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2240">fix: relation_rated logs a lowered rating with a negative delta</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T02:51:27Z">12-02 11:51</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary `relation_rated` logged the size of the change, never its direction, so a `rate_relation` call that lowered a relation by 2 logged `delta: 2`. ```diff - log.info(&quot;relation_rated&quot;, { target: id, delta: applied, attitude, clamped }); + log.info(&quot;relation_rated&quot;, { targe…</p>
+              <p class="item-meta"><span class="item-kind">pull_request</span><span class="item-host">github.com</span><time datetime="2026-12-02T02:51:27Z">12-02 11:51</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-26">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2232">[feature] Skill commands: the user runs a plugin skill by typing /&lt;plugin&gt;:&lt;skill&gt;</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T01:30:22Z">12-02 10:30</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description The user runs a plugin skill by typing `/&lt;plugin&gt;:&lt;skill&gt;` in the text input. Not breaking. Lands on the same integration branch as #2231. Decided (owner, 2026-12-01): - The `/` list in the text input shows plugin skills next to Backend commands, in two group…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T01:30:22Z">12-02 10:30</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-27">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/issues/2231">[feature] Plugins: a character's agent adds, updates and removes a plugin through yui_run, behind one Allow card</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T01:30:20Z">12-02 10:30</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Work description A character's agent adds, updates and removes a plugin through `yui_run`. Every add, update and remove raises one Allow card, and the user decides on that card. Not breaking. Decided (owner, 2026-12-01): - The agent asks the user before any install. It also a…</p>
+              <p class="item-meta"><span class="item-kind">issue</span><span class="item-host">github.com</span><time datetime="2026-12-02T01:30:20Z">12-02 10:30</time></p>
+            </details>
+          </li>
+            <li class="item" id="yui-repo-28">
+            <a class="item-title" href="https://github.com/yw0nam/YUI/pull/2238">feat: a character's agent adds plugins behind one Allow, and skill commands run plugin skills</a>
+            <p class="item-figure"><span class="figure-value"><time datetime="2026-12-02T01:30:18Z">12-02 10:30</time></span></p>
+            <details class="item-detail">
+              <summary><span lang="en">Details</span><span lang="ko">자세히</span></summary>
+              <p class="item-excerpt">## Summary A character's agent adds, updates and removes an MCP plugin through `yui_run`, behind one Plugin request card; the user runs any plugin skill (and the built-in `add-plugin` skill) by typing `/&lt;plugin&gt;:&lt;skill&gt;`. ```mermaid sequenceDiagram participant M as Backend model…</p>
+              <p class="item-meta"><span class="item-kind">feature</span><span class="item-host">github.com</span><time datetime="2026-12-02T01:30:18Z">12-02 10:30</time></p>
+            </details>
+          </li>
+          </ol>
+        </details>
+      </section>
+      
+      <!-- /slot -->
+    </div>
+  </main>
+
+  <nav class="days" aria-label="Other days">
+    <!-- slot: days -->
+    <a class="prev" href="../../../../../reports/2026/12/W1/02/"><span class="day-label"><span lang="en">Previous day</span><span lang="ko">이전 날</span></span><span class="day-date">2026-12-02</span></a>
+    
+      <!-- /slot -->
+    <a class="all" href="../../../../../"><span class="day-date"><span lang="en">All days</span><span lang="ko">모든 날</span></span></a>
+    <a class="next" href="#" hidden><span class="day-label"><span lang="en">Next day</span><span lang="ko">다음 날</span></span><span class="day-date"></span></a>
+    <p class="next-none" hidden><span lang="en">No next day yet</span><span lang="ko">아직 다음 날이 없습니다</span></p>
+  </nav>
+
+</div>
+<script>
+  // The earliest of the next seven days that has a page; producers can skip days.
+  (function () {
+    var stamp = document.querySelector(".masthead time[datetime]");
+    var next = document.querySelector(".days .next");
+    var none = document.querySelector(".days .next-none");
+    if (!stamp || !next || !none) return;
+    var start = Date.parse(stamp.getAttribute("datetime").slice(0, 10) + "T00:00:00Z");
+    function folder(day) {
+      var week = Math.floor((Number(day.slice(8, 10)) - 1) / 7) + 1;
+      return "../../../../../reports/" + day.slice(0, 4) + "/" + day.slice(5, 7) + "/W" + week + "/" + day.slice(8, 10) + "/";
+    }
+    var days = [1, 2, 3, 4, 5, 6, 7].map(function (n) { return new Date(start + n * 864e5).toISOString().slice(0, 10); });
+    Promise.all(days.map(function (day) {
+      return fetch(folder(day), { method: "HEAD" }).then(function (r) { return r.ok ? day : null; }, function () { return null; });
+    })).then(function (found) {
+      var day = found.filter(Boolean)[0];
+      if (!day) { none.hidden = false; return; }
+      next.href = folder(day);
+      next.querySelector(".day-date").textContent = day;
+      next.hidden = false;
+    });
+  })();
+</script>
+</body>
+</html>
